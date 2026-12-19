@@ -8,6 +8,9 @@ body {
     background-image: url('images (1).jfif');
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh; 
 
 
 }
@@ -19,16 +22,19 @@ header {
     color: white;
     text-align: center;
     padding: 20px;
+    width : 100%;
+    box-sizing: border-box;
     
 }
 
 .container {
-    width: 1000px;
-    max-width: 1000px;
-    margin: 30px auto;
+    width: 90%;
+    max-width: 80%;
+    margin: 20px auto;
     background: white;
     padding: 25px;
     border-radius: 8px;
+    box-sizing: border-box;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
