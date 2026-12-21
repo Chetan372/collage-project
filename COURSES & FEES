@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> COURSES & FEES - Chandigarh University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Courses & Fees </h1>
+    </header>
+
+    <div class="container">
+<P># COURSES & FEES
+
+Chandigarh University offers a wide range of academic programmes for students who want to build successful careers in different professional fields. The university provides undergraduate, postgraduate, and doctoral courses in several disciplines. Students can select programmes according to their educational qualifications, interests, and future career plans.
+
+The university offers courses in Engineering and Technology, Management, Computer Applications, Commerce, Law, Pharmacy, Architecture, Journalism, Hotel Management, Biotechnology, Science, and Humanities. These programmes are designed to provide students with academic knowledge, practical skills, and professional experience.
+
+In the field of Engineering and Technology, students can choose programmes such as Bachelor of Engineering (BE), Master of Engineering (ME), and specialized courses in Computer Science, Mechanical Engineering, Civil Engineering, Electronics, and other technical areas. These programmes focus on technical knowledge, problem-solving abilities, innovation, and practical learning.
+
+For students interested in business and management, Chandigarh University provides programmes such as Bachelor of Business Administration (BBA), Master of Business Administration (MBA), and other management-related courses. These programmes cover subjects such as marketing, finance, human resource management, business communication, entrepreneurship, and organizational management.
+
+The university also offers Computer Applications programmes, including Bachelor of Computer Applications (BCA) and Master of Computer Applications (MCA). These courses are suitable for students interested in software development, programming, computer systems, database management, web development, and information technology.
+
+Students interested in commerce can explore Bachelor of Commerce (B.Com) and related programmes. These courses cover accounting, business studies, taxation, financial management, economics, and other commerce-related subjects.
+
+The fee structure at Chandigarh University depends on the selected programme, specialization, course duration, and academic requirements. Generally, students are required to pay tuition fees on a semester basis. Additional charges may include examination fees, security deposits, hostel charges, and other applicable expenses.
+
+The university also provides scholarship opportunities to eligible students through CUCET and other scholarship schemes. The amount of scholarship depends on the applicable eligibility criteria and university policies.
+
+Students should understand that course fees are different for different programmes. For example, an engineering programme may have a different semester fee compared to a BCA, BBA, or B.Com programme.
+
+Before selecting any course, students should carefully check the latest fee structure, course duration, eligibility requirements, and available scholarship options on the official university website.
+
+Overall, Chandigarh University's wide range of academic programmes provides students with several opportunities to develop their knowledge, improve their skills, and prepare for future career opportunities. </p>
+
+    <a href="index.html" class="back-btn">← Back to Home</a>
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
