@@ -4,19 +4,13 @@ body {
     margin: 0;
     padding: 0;
     color: #333;
-    
     background-image: url('images (1).jfif');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
     min-height: 100vh; 
-
-
 }
-
-
-
 header {
     background-color: #b30000; /* Chandigarh University theme red */
     color: white;
